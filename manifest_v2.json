@@ -3,7 +3,7 @@
     "id": "979884106337",
     "restype": "watchface",
     "name": "彩虹弹簧 RAINBOW SLINKY",
-    "description": "RAINBOW SLINKY_彩虹弹簧_编织时间\n时间藏在彩虹弹簧里, 做的一个纯属娱乐的表盘\n目前支持小米手环 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6（手环 10 / 11 含 NFC）\n更新：做了手环 9 Pro / 10 Pro 版，也加了 REDMI Watch 6 版\n由于 AstroBox 平台限制, 无法上传动态照片, 想看实际效果以及具体怎么使用的详细说明, 可以移步小红书 @叫我Brin就好",
+    "description": "## 本次更新\n\n- 新增 **小米手环 9**\n\n## 支持设备\n\n- 小米手环 10 / 11(含 NFC)\n- 小米手环 9\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## 说明\n\nRAINBOW SLINKY_彩虹弹簧_编织时间\n\n时间藏在彩虹弹簧里, 做的一个纯属娱乐的表盘\n\n更新：做了手环 9 Pro / 10 Pro 版，也加了 REDMI Watch 6 版\n\n由于 AstroBox 平台限制, 无法上传动态照片, 想看实际效果以及具体怎么使用的详细说明, 可以移步小红书 @叫我Brin就好",
     "preview": [
       "media/00-预览-RW6-Pro.webp",
       "media/03-预览-翻转.png",
@@ -26,6 +26,11 @@
     }
   ],
   "downloads": {
+    "xmb9": {
+      "version": "0.0.1",
+      "file_name": "downloads/Rainbow Slinky Band9.face",
+      "versionCode": 1
+    },
     "xmrw6": {
       "version": "0.0.1",
       "file_name": "downloads/Rainbow Slinky RW6.face",
