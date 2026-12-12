@@ -90,6 +90,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "RAINBOW SLINKY",
+        "description": "## This update\n\n- Added **Xiaomi Smart Band 9**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## About\n\nRAINBOW SLINKY — rainbow slinky, woven time\n\nThe time is hidden in a rainbow slinky; a face I made purely for fun\n\nUpdate: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see how it actually looks, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
